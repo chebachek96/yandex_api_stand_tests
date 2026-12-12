@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+.continue/
+learning_materials/
+.env
+.env.*
+.idea/
+.vscode/
+.pytest/
